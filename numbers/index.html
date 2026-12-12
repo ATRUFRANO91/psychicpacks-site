@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6842957604">
+<title>Life Path Number Calculator and Meanings | Psychic Packs</title>
+<meta name="description" content="Find your Life Path number free, and read what Life Path 1 to 9, 11, 22 and 33 mean for your strengths, needs and best matches.">
+<link rel="canonical" href="https://psychicpacks.com/numbers/">
+<meta name="theme-color" content="#0e0f1f">
+<link rel="icon" href="../img/icon-64.png?v=2" type="image/png">
+<link rel="apple-touch-icon" href="../img/icon-180.png?v=2">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Psychic Packs">
+<meta property="og:title" content="Life Path Number Calculator and Meanings | Psychic Packs">
+<meta property="og:description" content="Find your Life Path number free, and read what Life Path 1 to 9, 11, 22 and 33 mean for your strengths, needs and best matches.">
+<meta property="og:url" content="https://psychicpacks.com/numbers/">
+<meta property="og:image" content="https://psychicpacks.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../styles.css?v=2">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../img/icon-64.png?v=2" alt="" width="32" height="32">Psychic Packs</a>
+<nav aria-label="Website"><a href="../cards/index.html">Card meanings</a><a href="../numbers/index.html">Numerology</a><a href="https://mobilepsychic.com/support.html">Support</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap">
+<p class="eyebrow">Free numerology guide</p>
+<h1>Life Path numbers</h1>
+<p class="lead">Your Life Path is the number numerologists read first: your main path in life and the lessons you're here to learn. It comes from your birth date alone.</p>
+<section class="panel calc"><h2>Find your Life Path</h2>
+<label for="birth">Your birthday</label> <input id="birth" type="date" min="1900-01-01">
+<p id="answer" aria-live="polite">Pick your birthday to see your number. It's worked out in your browser; nothing is sent anywhere.</p></section>
+<section><h2>How it's worked out</h2><p>Add every digit of your birth date, then keep adding the digits of the total until you reach a single digit. The master numbers 11, 22 and 33 are kept whole. For example, June 15, 1990 is 1+9+9+0+0+6+1+5 = 31, and 3+1 = 4, so Life Path 4.</p></section>
+<ul class="number-grid"><li><a href="life-path-1.html"><span class="num">1</span><span>The Leader</span></a></li><li><a href="life-path-2.html"><span class="num">2</span><span>The Peacemaker</span></a></li><li><a href="life-path-3.html"><span class="num">3</span><span>The Communicator</span></a></li><li><a href="life-path-4.html"><span class="num">4</span><span>The Builder</span></a></li><li><a href="life-path-5.html"><span class="num">5</span><span>The Adventurer</span></a></li><li><a href="life-path-6.html"><span class="num">6</span><span>The Nurturer</span></a></li><li><a href="life-path-7.html"><span class="num">7</span><span>The Seeker</span></a></li><li><a href="life-path-8.html"><span class="num">8</span><span>The Achiever</span></a></li><li><a href="life-path-9.html"><span class="num">9</span><span>The Humanitarian</span></a></li><li><a href="life-path-11.html"><span class="num">11</span><span>The Intuitive</span></a></li><li><a href="life-path-22.html"><span class="num">22</span><span>The Master Builder</span></a></li><li><a href="life-path-33.html"><span class="num">33</span><span>The Master Teacher</span></a></li></ul>
+<section class="cta"><h2>Go beyond your Life Path</h2><p>Psychic Packs adds today's number, your full numerology profile, a calendar of your best days and birthday love matches.</p><a class="button" href="https://apps.apple.com/us/app/id6842957604">Download free on the App Store</a></section>
+</div>
+<script>
+document.getElementById('birth').addEventListener('change', function (e) {
+  var digits = e.target.value.replace(/[^0-9]/g, '');
+  if (digits.length !== 8) return;
+  var n = digits.split('').reduce(function (a, d) { return a + Number(d); }, 0);
+  while (n > 9 && n !== 11 && n !== 22 && n !== 33) n = String(n).split('').reduce(function (a, d) { return a + Number(d); }, 0);
+  var a = document.getElementById('answer');
+  a.innerHTML = 'Your Life Path is <strong>' + n + '</strong>. <a href="life-path-' + n + '.html">Read what Life Path ' + n + ' means</a>';
+});
+</script>
+</main>
+<footer class="site"><div class="wrap">
+<p>© 2026 Alexander Rufrano. Psychic Packs is made by <a href="https://mobilepsychic.com/">Mobile Psychic</a>. Guidance for personal reflection, for adults 18+. Not a substitute for professional advice.</p>
+<p class="links"><a href="https://mobilepsychic.com/privacy.html">Privacy</a><a href="https://mobilepsychic.com/terms.html">Terms</a><a href="https://mobilepsychic.com/safety.html">Safety</a><a href="https://mobilepsychic.com/support.html">Support</a><a href="mailto:info@mobilepsychic.com">info@mobilepsychic.com</a></p>
+<p class="small">In the US, if you're struggling, call or text <a href="tel:988">988</a> any time.</p>
+</div></footer>
+</body>
+</html>
