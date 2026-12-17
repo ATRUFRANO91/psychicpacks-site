@@ -444,3 +444,63 @@ dialog.closeup::backdrop{background:rgba(0,0,0,.88)}
   .choices.packs .choice label{min-height:64px;gap:8px;padding:8px}
   .choices.packs .choice img{width:28px}
 }
+
+/* ---------- odds line, buttons on paper ---------- */
+.odds{margin:10px 2px 0;font-size:14px;color:var(--haze)}
+.sheet .button.ghost.on-paper{color:#4b2a62;box-shadow:inset 0 0 0 1px rgba(75,42,98,.45)}
+.sheet .button.ghost.on-paper:hover{background:rgba(75,42,98,.07)}
+.sheet .button.ghost.on-paper[aria-pressed="true"]{background:#4b2a62;color:var(--paper)}
+#after-open[hidden],[hidden].button{display:none}
+
+/* ---------- My packs: stats, days, album, every pack ---------- */
+.me h2{margin-top:56px}
+.me-empty{padding:24px;border-radius:18px;background:var(--dusk);box-shadow:inset 0 0 0 1px var(--line);max-width:640px}
+.me-empty p:first-child{font-size:18px}
+.stats{display:flex;flex-wrap:wrap;gap:12px 40px;margin:18px 0 6px}
+.stats[hidden]{display:none}
+.stats div{min-width:120px}
+.stats dt{font-size:14.5px;color:var(--haze)}
+.stats dd{margin:0;font:400 44px/1.1 var(--serif);color:var(--moon)}
+.stats dd small{font:400 16px var(--sans);color:var(--haze)}
+.cal{max-width:620px}
+.cal-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.cal-head h3{margin:0;font-size:22px}
+.cal-head .textbutton{color:var(--gilt);font-size:14.5px}
+.cal-head .textbutton:disabled{opacity:.35;cursor:default}
+.cal-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.cal-grid li{position:relative;aspect-ratio:3/4;border-radius:8px;background:rgba(237,232,247,.05);font-size:13px;color:var(--haze)}
+.cal-grid li.wd{aspect-ratio:auto;background:none;text-align:center;font-weight:600;font-size:12.5px}
+.cal-grid li.blank{background:none}
+.cal-grid li.today{box-shadow:inset 0 0 0 2px var(--gilt)}
+.cal-grid li > span,.cal-grid a span{position:absolute;left:6px;top:4px}
+.cal-grid a{position:absolute;inset:0;display:block;border-radius:8px;overflow:hidden;color:#fff;text-decoration:none}
+.cal-grid a img{width:100%;height:100%;object-fit:cover;display:block}
+.cal-grid a img.rev{transform:rotate(180deg)}
+.cal-grid a span{font-weight:700;text-shadow:0 1px 3px #000}
+.cal-grid a b{position:absolute;right:4px;bottom:4px;font-size:11px;background:rgba(0,0,0,.6);border-radius:6px;padding:1px 4px}
+.album{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:10px}
+.album li{position:relative;text-align:center;font-size:11.5px;line-height:1.2;color:var(--haze)}
+.album img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:6px;opacity:.28;filter:grayscale(.6)}
+.album li.got img{opacity:1;filter:none;box-shadow:0 0 0 1px rgba(245,235,209,.6)}
+.album li.got.major img{box-shadow:0 0 0 2px #f2c75c,0 0 12px rgba(242,199,92,.5)}
+.album li.got{color:var(--moon)}
+.album span{display:block;margin-top:4px}
+.album b{position:absolute;right:3px;top:3px;font-size:11px;background:rgba(0,0,0,.65);color:#ffe8a3;border-radius:6px;padding:1px 5px}
+.history{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px;max-width:760px}
+.h-link{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:start;padding:14px;border-radius:16px;background:var(--dusk);box-shadow:inset 0 0 0 1px var(--line);color:var(--moon);text-decoration:none}
+.h-link:hover{box-shadow:inset 0 0 0 1px var(--gilt)}
+.h-art{width:64px;height:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}
+.h-link h3{margin:0;font-size:20px}
+.h-link .small{margin:0 0 4px}
+.h-q{font:italic 16px/1.4 var(--serif);color:#e6dcf5;margin:0 0 8px}
+.h-cards{display:flex;flex-wrap:wrap;gap:6px}
+.h-cards img{width:36px;height:48px;object-fit:cover;border-radius:4px}
+.h-cards img.rev{transform:rotate(180deg)}
+.h-cards img.gold{box-shadow:0 0 0 2px #f2c75c}
+@media (max-width:560px){
+  .stats{gap:10px 24px}
+  .stats dd{font-size:34px}
+  .cal-grid{gap:4px}
+  .cal-grid li{font-size:11.5px}
+  .album{grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:8px}
+}
